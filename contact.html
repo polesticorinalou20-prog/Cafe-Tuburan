@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <title>TUBURAN CAFE in Boljoon, Cebu</title>
+     <meta name= "description" content ="Cozy,Local café,Relaxing ambiance,Coffee blends,Comfort food,Affordable,Chill spot,Friendly service,Aesthetic vibes,Community hangout">
+    <meta name= "keyword" content="Tuburan Café offers cozy ambiance with tasty treats.">   
+     </HEAD>
+ 
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins', sans-serif;}
+body{background:#fdf6f0;color:#2f1f14;overflow-x:hidden;line-height:1.6;}
+  body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url("baam1.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+    }
+header{
+  position:fixed;top:0;left:0;width:100%;background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(12px);display:flex;justify-content:center;z-index:9999;
+  padding:16px 0;box-shadow:0 4px 12px rgba(0,0,0,0.3);
+  transition: all 0.4s ease;
+}
+header.shrink{padding:10px 0;box-shadow:0 4px 20px rgba(0,0,0,0.4);}
+.nav-container{display:flex;gap:20px;}
+.nav-container a{
+  color:#d4af37;text-decoration:none;font-weight:700;
+  font-size:clamp(20px,1.3vw,30px);text-transform:uppercase;
+  transition:0.3s;
+}
+.nav-container a:hover{color:BLACK;transform:scale(1.05);}
+main{padding-top:100px;padding-bottom:60px;}
+.section-title{
+  text-align:center;font-family:'Playfair Display',serif;font-size:2.5rem;
+  color:gold;margin-bottom:40px;animation:fadeInDown 1s ease forwards;
+}
+.contact-info{
+  max-width:1000px;margin:0 auto;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:30px;
+  animation:fadeInUp 1s ease forwards;
+}
+.info-item{
+  background:rgba(255,255,255,0.08);padding:25px;border-radius:18px;
+  border:1px solid rgba(212,175,55,0.25);box-shadow:0 18px 50px rgba(0,0,0,0.2);
+  transition:transform 0.3s, box-shadow 0.3s;
+}
+.info-item:hover{transform:translateY(-8px);box-shadow:0 25px 70px rgba(0,0,0,0.35);}
+.info-item h3{color:brown;margin-bottom:12px;font-size:1.4rem;}
+.info-item p{color:#2f1f14;font-size:1rem;line-height:1.4;}
+.map-container{
+  max-width:1100px;margin:50px auto;border-radius:20px;overflow:hidden;
+  box-shadow:0 30px 80px rgba(0,0,0,0.4);animation:fadeIn 1.5s ease forwards;
+}
+.map-container iframe{width:100%;height:450px;border:0;transition:transform 0.5s;}
+.map-container iframe:hover{transform:scale(1.02);}
+footer{
+  text-align:center;padding:40px;background:#0006;color:#fff;
+  margin-top:40px;letter-spacing:0.5px;font-size:0.95rem;
+}
+@keyframes fadeInDown{
+  0%{opacity:0;transform:translateY(-50px);}
+  100%{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeInUp{
+  0%{opacity:0;transform:translateY(50px);}
+  100%{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeIn{
+  0%{opacity:0;}
+  100%{opacity:1;}
+}
+@media(max-width:900px){.contact-info{grid-template-columns:1fr;}}
+</style>
+</head>
+
+<body>
+<header id="header">
+  <nav class="nav-container">
+    <a href="index.html">Home</a>
+    <a href="Event.html">Event</a>
+    <a href="Contact.html">Contact</a>
+    <a href="Product 1.html">Products</a>
+  </nav>
+</header>
+
+<main>
+  <h2 class="section-title">Contact Us</h2>
+  <div class="contact-info">
+    <div class="info-item">
+      <h3>Email</h3>
+      <p>analynentrada@gmail.com</p>
+    </div>
+    <div class="info-item">
+      <h3>Mobile Number</h3>
+      <p>09225184314</p>
+    </div>
+    <div class="info-item">
+      <h3>Permanent Address</h3>
+      <p>Natalio Bacalso Avenue, Boljoon, Cebu</p>
+    </div>
+  </div>
+  
+<footer>
+  © 2025 TUBURAN CAFE
+</footer>
+
+<script>
+const header = document.getElementById("header");
+window.addEventListener("scroll", () => {
+  header.classList.toggle("shrink", window.scrollY > 90);
+});
+</script>
+</body>
+</html>

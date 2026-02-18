@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Tuburan Cafe | Boljoon Cebu</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("baam1.jpg") no-repeat center/cover fixed;
+    color:#fff;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:70px 20px 40px;
+}
+
+header h1{
+    font-size:3rem;
+    letter-spacing:4px;
+    font-weight:700;
+}
+
+header p{
+    margin-top:10px;
+    font-weight:300;
+    opacity:.9;
+}
+
+/* NAVIGATION */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:15px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#f5d7b2;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    font-size:2rem;
+    font-weight:600;
+}
+
+/* SECTION TITLE */
+.section-header{
+    text-align:center;
+    margin-top:60px;
+    font-size:2rem;
+    font-weight:600;
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    margin:40px auto 80px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.4);
+    transition:0.4s ease;
+    cursor:pointer;
+    position:relative;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 12px 35kpx rgba(0,0,0,0.6);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    border-radius:15px;
+    object-fit:cover;
+}
+
+.card h2{
+    text-align:center;
+    margin:15px 0;
+}
+
+/* BADGE */
+.badge{
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:#f5d7b2;
+    color:#4b2e19;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:0.8rem;
+    font-weight:bold;
+}
+
+/* INFO */
+.info{
+    max-height:0;
+    overflow:hidden;
+    opacity:0;
+    transition:0.5s ease;
+    font-size:0.9rem;
+}
+
+.info.show{
+    max-height:600px;
+    opacity:1;
+    margin-top:10px;
+}
+
+.info p{
+    margin-bottom:6px;
+    line-height:1.5;
+}
+
+/* BUTTON */
+.order-btn{
+    margin-top:12px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:#f5d7b2;
+    color:#4b2e19;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.order-btn:hover{
+    background:#fff;
+}
+
+/* MODAL */8
+.modal{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.7);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+    background:#fff;
+    color:#333;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    width:90%;
+    max-width:400px;
+    animation:fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:scale(0.8);}
+    to{opacity:1; transform:scale(1);}
+}
+
+.close{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    border-radius:20px;
+    background:#4b2e19;
+    color:#fff;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:rgba(0,0,0,0.8);
+    font-size:0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TUBURAN CAFE</h1>
+<p>Boljoon, Cebu | Cozy • Local • Premium</p>
+</header>
+
+<nav>
+ <a href="index.html">Home</a>
+    <a href="Event.html">Event</a>
+    <a href="contact.html">Contact</a>
+    <a href="Product 1.html">Product</a>
+     
+</nav>
+
+<div class="hero">Taste the Best of Tuburan ☕</div>
+
+<h2 class="section-header">Our Coffee Collection</h2>
+
+<section class="container">
+
+<!-- ROASTED -->
+<div class="card">
+<span class="badge">Best Seller</span>
+<img src="X.jpg">
+<h2>Roasted Coffee Beans</h2>
+<div class="info">
+<p><b>Description:</b> Rich, bold locally grown beans roasted to perfection.</p>
+<p><b>Benefits:</b> Natural energy and antioxidants.</p>
+<p><b>Advantages:</b> Fresh and premium quality.</p>
+<button class="order-btn" onclick="openModal('Roasted Coffee Beans')">Order Now</button>
+</div>
+</div>
+
+<!-- GROUND -->
+<div class="card">
+<img src="Z.jpg">
+<h2>Ground Coffee</h2>
+<div class="info">
+<p><b>Description:</b> Smooth, aromatic, full-bodied coffee.</p>
+<p><b>Benefits:</b> Boosts focus and mood.</p>
+<button class="order-btn" onclick="openModal('Ground Coffee')">Order Now</button>
+</div>
+</div>
+
+<!-- SPANISH LATTE -->
+<div class="card">
+<span class="badge">Popular</span>
+<img src="2.jpg">
+<h2>Spanish Latte</h2>
+<div class="info">
+<p><b>Description:</b> Creamy espresso with sweet milk blend.</p>
+<button class="order-btn" onclick="openModal('Spanish Latte')">Order Now</button>
+</div>
+</div>
+
+<!-- CHOCO DRINK -->
+<div class="card">
+<img src="1.jpg">
+<h2>Choco Drink</h2>
+<div class="info">
+<p><b>Description:</b> Rich and creamy premium cacao drink.</p>
+<button class="order-btn" onclick="openModal('Choco Drink')">Order Now</button>
+</div>
+</div>
+
+<!-- TUBURAN LATTE -->
+<div class="card">
+<img src="3.jpg">
+<h2>Tuburan Latte</h2>
+<div class="info">
+<p><b>Description:</b> Signature espresso with steamed milk.</p>
+<button class="order-btn" onclick="openModal('Tuburan Latte')">Order Now</button>
+</div>
+</div>
+
+<!-- CARAMEL LATTE -->
+<div class="card">
+<img src="4.jpg">
+<h2>Caramel Latte</h2>
+<div class="info">
+<p><b>Description:</b> Espresso blended with caramel sweetness.</p>
+<button class="order-btn" onclick="openModal('Caramel Latte')">Order Now</button>
+</div>
+</div>
+
+</section>
+
+<footer>
+© 2025 Tuburan Cafe — All Rights Reserved
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+<div class="modal-content">
+<h3 id="modalText"></h3>
+<p>Thank you for choosing Tuburan Cafe ☕</p>
+<button class="close" onclick="closeModal()">Close</button>
+</div>
+</div>
+
+<script>
+const cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+card.addEventListener("click",()=>{
+const info=card.querySelector(".info");
+info.classList.toggle("show");
+});
+});
+
+function openModal(item){
+event.stopPropagation();
+document.getElementById("modalText").innerText="Order: "+item;
+document.getElementById("modal").style.display="flex";
+}
+
+function closeModal(){
+document.getElementById("modal").style.display="none";
+}
+</script>
+
+</body>
+</html>
